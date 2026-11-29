@@ -1,8 +1,8 @@
 {
- "key": "3fc6573c",
+ "key": "2b4e7d2b",
  "stars": 1,
- "contributions": 550,
- "repos": 7,
+ "contributions": 558,
+ "repos": 8,
  "followers": 2,
  "languages": [
   [
@@ -15,7 +15,7 @@
   ],
   [
    "TypeScript",
-   195805
+   282963
   ],
   [
    "Python",
@@ -27,11 +27,11 @@
   ],
   [
    "CSS",
-   13228
+   15104
   ],
   [
    "HTML",
-   11364
+   12662
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 8,
     "day": 29,
     "today": true
    },
@@ -124,8 +124,8 @@
   ]
  ],
  "streak": {
-  "current": 32,
-  "longest": 32
+  "current": 33,
+  "longest": 33
  },
  "pins": [
   {
@@ -175,6 +175,15 @@
    "fork": false,
    "stars": 1,
    "language": "CSS",
+   "topics": []
+  },
+  {
+   "name": "hanzu-studio",
+   "url": "https://github.com/hanxthvy/hanzu-studio",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {

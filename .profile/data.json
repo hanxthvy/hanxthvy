@@ -1,5 +1,5 @@
 {
- "key": "bb8064e9",
+ "key": "a77779eb",
  "stars": 1,
  "contributions": 641,
  "repos": 9,
@@ -18,12 +18,12 @@
    293163
   ],
   [
-   "Python",
-   109702
+   "C",
+   109735
   ],
   [
-   "C",
-   95825
+   "Python",
+   109702
   ],
   [
    "Java",
@@ -113,9 +113,13 @@
    {
     "c": 13,
     "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -183,7 +187,7 @@
    "text": "Mainline Linux on the itel RS4 (MT6789 / Helio G99): boots to a text console on the phone's own display",
    "fork": false,
    "stars": 0,
-   "language": "C",
+   "language": "Batchfile",
    "topics": []
   },
   {

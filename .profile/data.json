@@ -1,7 +1,7 @@
 {
- "key": "a77779eb",
+ "key": "bea8b28b",
  "stars": 1,
- "contributions": 641,
+ "contributions": 654,
  "repos": 9,
  "followers": 2,
  "languages": [
@@ -19,7 +19,7 @@
   ],
   [
    "C",
-   109735
+   124868
   ],
   [
    "Python",
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 6,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -128,8 +132,8 @@
   ]
  ],
  "streak": {
-  "current": 47,
-  "longest": 47
+  "current": 49,
+  "longest": 49
  },
  "pins": [
   {
@@ -184,11 +188,21 @@
   {
    "name": "itel-rs4-linux",
    "url": "https://github.com/hanxthvy/itel-rs4-linux",
-   "text": "Mainline Linux on the itel RS4 (MT6789 / Helio G99): boots to a text console on the phone's own display",
+   "text": "Mainline Linux for the itel RS4 (MT6789 / Helio G99): board DTS, panel, FT8057S touch and CONNSYS drivers, boot image tooling",
    "fork": false,
    "stars": 0,
    "language": "Batchfile",
-   "topics": []
+   "topics": [
+    "arm64",
+    "helio-g99",
+    "linux-kernel",
+    "mainline-linux",
+    "mt6789",
+    "panfrost",
+    "void-linux",
+    "focaltech-touch",
+    "itel-rs4"
+   ]
   },
   {
    "name": "hanzu-studio",

@@ -1,7 +1,7 @@
 {
- "key": "a6c5dd46",
- "stars": 1,
- "contributions": 872,
+ "key": "f0b033fe",
+ "stars": 2,
+ "contributions": 874,
  "repos": 9,
  "followers": 2,
  "languages": [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 24,
     "today": true
    },
@@ -140,8 +140,8 @@
   ]
  ],
  "streak": {
-  "current": 57,
-  "longest": 57
+  "current": 58,
+  "longest": 58
  },
  "pins": [
   {
@@ -185,20 +185,11 @@
  ],
  "all": [
   {
-   "name": "portfolio",
-   "url": "https://github.com/hanxthvy/portfolio",
-   "text": "",
-   "fork": false,
-   "stars": 1,
-   "language": "CSS",
-   "topics": []
-  },
-  {
    "name": "itel-rs4-linux",
    "url": "https://github.com/hanxthvy/itel-rs4-linux",
    "text": "Mainline Linux for the itel RS4 (MT6789 / Helio G99): board DTS, panel, FT8057S touch and CONNSYS drivers, boot image tooling",
    "fork": false,
-   "stars": 0,
+   "stars": 1,
    "language": "C",
    "topics": [
     "arm64",
@@ -211,6 +202,15 @@
     "focaltech-touch",
     "itel-rs4"
    ]
+  },
+  {
+   "name": "portfolio",
+   "url": "https://github.com/hanxthvy/portfolio",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "CSS",
+   "topics": []
   },
   {
    "name": "hanzu-studio",
